@@ -1,1 +1,1 @@
-http://ssense.github.io/vue-carousel/guide/
+Vue Carousel http://ssense.github.io/vue-carousel/guide/
