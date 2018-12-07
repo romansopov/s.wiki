@@ -1,0 +1,1 @@
+http://ssense.github.io/vue-carousel/guide/
